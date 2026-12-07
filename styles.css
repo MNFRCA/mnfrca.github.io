@@ -1,0 +1,196 @@
+
+:root {
+
+    --light-blue-color : #caf0fa;
+    --mid-light-blue-color : #9fe9fd;
+    --mid-dark-blue-color : #52c9e8;
+    --dark_blue_color : #002d5d;
+    --light_accent_tan_color: #CCC7BC;
+    --accent_tan_color : #c0b59e;
+    --dark_accent_tan_color : #5C4D30;
+
+}
+
+@font-face {
+    font-family: archive-regular;
+    src: url(./fonts/Archive-Regular);
+}
+
+html, body {
+    height: 100px;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+
+
+    background-color: var(--light_accent_tan_color);
+}
+
+h1 {
+    font-family: archive-regular;
+    font-weight:400;
+    font-style: normal;
+
+    font-size:40pt;
+
+    color: var(--dark_blue_color)
+    
+}
+
+h2 {
+    font-family: "Shrikhand", serif;
+    font-weight:400;
+    font-style: normal;
+
+    font-size:25pt;
+
+    color: var(--dark_blue_color);
+
+    margin-bottom: -20px;
+
+    margin-top: 0px;
+}
+
+p {
+
+    font-family: "Comfortaa", sans-serif;
+    font-weight:400;
+    font-style: normal;
+
+    font-size:18pt;
+
+    color: var(--dark_blue_color);
+}
+
+a {
+
+    font-family: "Comfortaa", sans-serif;
+    font-weight:400;
+    font-style: normal;
+
+    font-size:18pt;
+
+    text-decoration: underline;
+
+    color: var(--dark_blue_color);
+
+}
+
+.sticky {
+
+    position: sticky;
+
+}
+
+.alert {
+
+    position: sticky;
+    top:0;
+
+    background-color: lightcoral;
+
+    height:100px;
+
+    text-align: center;
+
+    align-content:center;
+
+}
+
+#top_bar {
+
+    background-color: var(--accent_tan_color);
+
+    position:sticky;
+    top: 0;
+
+    height:150px;
+
+    padding-left:25px;
+
+}
+
+
+#corner_logo {
+
+    right:10px;
+    top:10px;
+    
+    position:absolute;
+
+    height:75%;
+
+    top:12.5%;
+
+}
+
+h1.top_bar {
+
+    margin-bottom: -20px;
+
+    
+}
+
+h2.top_bar {
+
+    margin-top: -10px;
+    margin-bottom: -25px;
+
+}
+
+.content-container {
+
+    padding:20px;
+
+    
+    display:flex;
+
+}
+
+.small_content_box {
+
+    background-color: var(--light-blue-color);
+
+    margin: 10px;
+    padding:10px;
+
+    border-radius: 10px;
+    
+
+    width:100%;
+
+}
+
+footer {
+
+    background-color: var(--dark_blue_color);
+
+    height:80px;
+
+    position:relative;
+
+    bottom:0;
+
+    padding:10px
+
+}
+
+p2, a.p2{
+
+    font-family: "Comfortaa", sans-serif;
+    font-weight:400;
+    font-style: normal;
+
+    position: relative;
+
+    font-size:10pt;
+
+    height:100%;
+
+    vertical-align: middle;
+
+    text-decoration: underline;
+
+    color: var(--light-blue-color);
+
+}
